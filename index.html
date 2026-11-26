@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Al Madina Pharmacy - Sehat Ka Bharosa, Saryab Mein</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  body { font-family: 'Inter', sans-serif; }
+  h1,h2,h3,h4,.font-heading { font-family: 'Poppins', sans-serif; }
+  html { scroll-behavior: smooth; }
+  .reveal { opacity: 0; transform: translateY(30px); transition: opacity .8s ease, transform .8s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .card { transition: transform .3s ease, box-shadow .3s ease; }
+  .card:hover { transform: translateY(-6px); box-shadow: 0 20px 40px rgba(6,95,70,.15); }
+  .wa-float { animation: pulse 2s infinite; }
+  @keyframes pulse { 0%,100% { box-shadow: 0 0 0 0 rgba(37,211,102,.7); } 70% { box-shadow: 0 0 0 16px rgba(37,211,102,0); } }
+</style>
+</head>
+<body class="bg-white text-gray-800 antialiased">
+
+<!-- Sticky Top Bar -->
+<div class="bg-[#065F46] text-white text-sm">
+  <div class="max-w-7xl mx-auto px-4 py-2 flex flex-wrap items-center justify-between gap-2">
+    <span class="flex items-center gap-2"><svg class="w-4 h-4 text-[#F59E0B]" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm1 14h-2v-2h2v2zm0-4h-2V7h2v5z"/></svg> Open 24 Hours, 7 Days a Week</span>
+    <a href="tel:03158366684" class="flex items-center gap-2 hover:text-[#F59E0B]"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg> 03158366684</a>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="sticky top-0 z-40 bg-white shadow-sm">
+  <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+    <a href="#home" class="flex items-center gap-2">
+      <div class="w-11 h-11 rounded-xl bg-[#065F46] flex items-center justify-center text-white font-bold text-xl">AM</div>
+      <div>
+        <div class="font-heading font-bold text-[#065F46] leading-tight">Al Madina</div>
+        <div class="text-xs text-gray-500 leading-tight">Pharmacy</div>
+      </div>
+    </a>
+    <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-gray-700">
+      <a href="#home" class="hover:text-[#065F46]">Home</a>
+      <a href="#services" class="hover:text-[#065F46]">Services</a>
+      <a href="#why" class="hover:text-[#065F46]">Why Us</a>
+      <a href="#reviews" class="hover:text-[#065F46]">Reviews</a>
+      <a href="#contact" class="hover:text-[#065F46]">Contact</a>
+    </nav>
+    <a href="tel:03158366684" class="hidden md:inline-flex items-center gap-2 bg-[#065F46] text-white px-5 py-2.5 rounded-full font-semibold text-sm hover:bg-[#044a37] transition">Call Now</a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section id="home" class="bg-[#F3F4F6]">
+  <div class="max-w-7xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+    <div class="reveal">
+      <span class="inline-block bg-[#F59E0B]/15 text-[#065F46] text-sm font-semibold px-4 py-1.5 rounded-full border border-[#F59E0B]/40">Licensed & Trusted Pharmacy in Saryab</span>
+      <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-[#065F46] mt-5 leading-tight">Sehat Ka Bharosa, Ab Saryab Mein</h1>
+      <p class="mt-5 text-gray-600 text-lg leading-relaxed">Al Madina Pharmacy aapki sehat ka bharosa. 100% original medicines, fast home delivery, aur 24 hours service — sab kuch aapke liye. Saryab ki apni pharmacy, ab aapke ghar tak.</p>
+      <div class="mt-8 flex flex-wrap gap-4">
+        <a href="https://wa.me/923158366684" class="inline-flex items-center gap-2 bg-[#065F46] text-white px-7 py-3.5 rounded-full font-semibold shadow-lg hover:bg-[#044a37] transition">Order on WhatsApp</a>
+        <a href="tel:03158366684" class="inline-flex items-center gap-2 bg-white text-[#065F46] border-2 border-[#065F46] px-7 py-3.5 rounded-full font-semibold hover:bg-[#065F46] hover:text-white transition">Call 03158366684</a>
+      </div>
+      <div class="mt-10 grid grid-cols-3 gap-4">
+        <div class="bg-white rounded-xl p-4 text-center shadow-sm"><div class="font-heading font-bold text-2xl text-[#065F46]">24/7</div><div class="text-xs text-gray-500 mt-1">Open</div></div>
+        <div class="bg-white rounded-xl p-4 text-center shadow-sm"><div class="font-heading font-bold text-2xl text-[#065F46]">100%</div><div class="text-xs text-gray-500 mt-1">Original</div></div>
+        <div class="bg-white rounded-xl p-4 text-center shadow-sm"><div class="font-heading font-bold text-2xl text-[#065F46]">5000+</div><div class="text-xs text-gray-500 mt-1">Happy Customers</div></div>
+      </div>
+    </div>
+    <div class="reveal relative">
+      <div class="rounded-3xl overflow-hidden shadow-2xl">
+        <img src="https://images.unsplash.com/photo-1585435557343-3b092031a831?auto=format&fit=crop&w=900&q=80" alt="Professional Pharmacy" class="w-full h-[420px] object-cover">
+      </div>
+      <div class="absolute -bottom-6 -left-6 bg-white rounded-2xl shadow-xl p-4 flex items-center gap-3">
+        <div class="w-12 h-12 rounded-full bg-[#F59E0B]/20 flex items-center justify-center text-[#F59E0B] font-bold">★</div>
+        <div><div class="font-semibold text-sm">Trusted by Saryab</div><div class="text-xs text-gray-500">5000+ happy customers</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Trust Bar -->
+<section class="bg-[#065F46] text-white">
+  <div class="max-w-7xl mx-auto px-4 py-8 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+    <div class="flex flex-col items-center gap-2"><span class="text-2xl">Licensed</span><span class="text-sm opacity-90">Licensed Pharmacy</span></div>
+    <div class="flex flex-col items-center gap-2"><span class="text-2xl">100%</span><span class="text-sm opacity-90">Original Medicines</span></div>
+    <div class="flex flex-col items-center gap-2"><span class="text-2xl">Fast</span><span class="text-sm opacity-90">Home Delivery</span></div>
+    <div class="flex flex-col items-center gap-2"><span class="text-2xl">Expert</span><span class="text-sm opacity-90">Guidance</span></div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="text-center mb-12 reveal">
+      <h2 class="font-heading text-3xl md:text-4xl font-bold text-[#065F46]">Our Services</h2>
+      <p class="text-gray-500 mt-3">Premium pharmacy care for you and your family</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="card bg-[#F3F4F6] rounded-2xl p-7 reveal"><div class="w-14 h-14 rounded-xl bg-[#065F46] text-white flex items-center justify-center text-2xl mb-5">🚚</div><h3 class="font-heading font-semibold text-lg text-[#065F46]">Home Delivery in Saryab</h3><p class="text-gray-600 text-sm mt-2 leading-relaxed">Fast and safe medicine delivery right at your doorstep across Saryab.</p></div>
+      <div class="card bg-[#F3F4F6] rounded-2xl p-7 reveal"><div class="w-14 h-14 rounded-xl bg-[#065F46] text-white flex items-center justify-center text-2xl mb-5">📋</div><h3 class="font-heading font-semibold text-lg text-[#065F46]">Prescription on WhatsApp</h3><p class="text-gray-600 text-sm mt-2 leading-relaxed">Send your prescription on WhatsApp and we will prepare your order instantly.</p></div>
+      <div class="card bg-[#F3F4F6] rounded-2xl p-7 reveal"><div class="w-14 h-14 rounded-xl bg-[#065F46] text-white flex items-center justify-center text-2xl mb-5">🩺</div><h3 class="font-heading font-semibold text-lg text-[#065F46]">Diabetes & BP Care</h3><p class="text-gray-600 text-sm mt-2 leading-relaxed">Dedicated support and guidance for diabetes and blood pressure patients.</p></div>
+      <div class="card bg-[#F3F4F6] rounded-2xl p-7 reveal"><div class="w-14 h-14 rounded-xl bg-[#F59E0B] text-white flex items-center justify-center text-2xl mb-5">🚑</div><h3 class="font-heading font-semibold text-lg text-[#065F46]">24 Hours Emergency Service</h3><p class="text-gray-600 text-sm mt-2 leading-relaxed">Round the clock emergency medicine service whenever you need it.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- How to Order -->
+<section class="py-20 bg-[#F3F4F6]">
+  <div class="max-w-5xl mx-auto px-4">
+    <div class="text-center mb-12 reveal"><h2 class="font-heading text-3xl md:text-4xl font-bold text-[#065F46]">How To Order</h2></div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="reveal text-center bg-white rounded-2xl p-8 shadow-sm"><div class="w-16 h-16 mx-auto rounded-full bg-[#065F46] text-white font-heading font-bold text-2xl flex items-center justify-center">1</div><h3 class="font-heading font-semibold text-lg mt-5 text-[#065F46]">WhatsApp par Prescription Bhejein</h3><p class="text-gray-600 text-sm mt-2">Send your prescription photo on our WhatsApp number.</p></div>
+      <div class="reveal text-center bg-white rounded-2xl p-8 shadow-sm"><div class="w-16 h-16 mx-auto rounded-full bg-[#065F46] text-white font-heading font-bold text-2xl flex items-center justify-center">2</div><h3 class="font-heading font-semibold text-lg mt-5 text-[#065F46]">Hum Confirm Karenge</h3><p class="text-gray-600 text-sm mt-2">We confirm availability and price with you before delivery.</p></div>
+      <div class="reveal text-center bg-white rounded-2xl p-8 shadow-sm"><div class="w-16 h-16 mx-auto rounded-full bg-[#F59E0B] text-white font-heading font-bold text-2xl flex items-center justify-center">3</div><h3 class="font-heading font-semibold text-lg mt-5 text-[#065F46]">Dawai Ghar Par</h3><p class="text-gray-600 text-sm mt-2">Medicines delivered safely to your home.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Why Choose Us -->
+<section id="why" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+    <div class="reveal rounded-3xl overflow-hidden shadow-xl">
+      <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=80" alt="Pharmacy care" class="w-full h-[420px] object-cover">
+    </div>
+    <div class="reveal">
+      <h2 class="font-heading text-3xl md:text-4xl font-bold text-[#065F46]">Why Choose Al Madina Pharmacy?</h2>
+      <p class="text-gray-600 mt-4 leading-relaxed">We are committed to providing trusted, original and affordable healthcare to the people of Saryab.</p>
+      <ul class="mt-6 space-y-4">
+        <li class="flex items-start gap-3"><span class="mt-1 w-6 h-6 rounded-full bg-[#065F46] text-white flex items-center justify-center text-sm flex-shrink-0">✓</span><span>100% Original & Licensed Medicines</span></li>
+        <li class="flex items-start gap-3"><span class="mt-1 w-6 h-6 rounded-full bg-[#065F46] text-white flex items-center justify-center text-sm flex-shrink-0">✓</span><span>Open 24 Hours, 7 Days a Week</span></li>
+        <li class="flex items-start gap-3"><span class="mt-1 w-6 h-6 rounded-full bg-[#065F46] text-white flex items-center justify-center text-sm flex-shrink-0">✓</span><span>Fast Home Delivery in Saryab</span></li>
+        <li class="flex items-start gap-3"><span class="mt-1 w-6 h-6 rounded-full bg-[#065F46] text-white flex items-center justify-center text-sm flex-shrink-0">✓</span><span>Expert Guidance & Customer Care</span></li>
+        <li class="flex items-start gap-3"><span class="mt-1 w-6 h-6 rounded-full bg-[#065F46] text-white flex items-center justify-center text-sm flex-shrink-0">✓</span><span>Trusted by 5000+ Customers</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section id="reviews" class="py-20 bg-[#F3F4F6]">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="text-center mb-12 reveal"><h2 class="font-heading text-3xl md:text-4xl font-bold text-[#065F46]">Customer Reviews</h2></div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="reveal bg-white rounded-2xl p-7 shadow-sm"><div class="text-[#F59E0B] text-xl">★★★★★</div><p class="text-gray-600 mt-3 leading-relaxed">"Al Madina Pharmacy ka service bohat acha hai. 24 hours open, aur medicines bhi original milte hain. Highly recommended!"</p><div class="mt-5 flex items-center gap-3"><div class="w-10 h-10 rounded-full bg-[#065F46] text-white flex items-center justify-center font-bold">A</div><div><div class="font-semibold text-sm">Ahmed Khan</div><div class="text-xs text-gray-500">Saryab</div></div></div></div>
+      <div class="reveal bg-white rounded-2xl p-7 shadow-sm"><div class="text-[#F59E0B] text-xl">★★★★★</div><p class="text-gray-600 mt-3 leading-relaxed">"WhatsApp par prescription bheja, 30 minutes mein home delivery ho gayi. Bohat convenient service hai."</p><div class="mt-5 flex items-center gap-3"><div class="w-10 h-10 rounded-full bg-[#065F46] text-white flex items-center justify-center font-bold">F</div><div><div class="font-semibold text-sm">Fatima Bibi</div><div class="text-xs text-gray-500">Gas Line Road, Saryab</div></div></div></div>
+      <div class="reveal bg-white rounded-2xl p-7 shadow-sm"><div class="text-[#F59E0B] text-xl">★★★★★</div><p class="text-gray-600 mt-3 leading-relaxed">"Diabetes care ka guidance milta hai. Staff bohat helpful aur professional hai. Best pharmacy in Saryab."</p><div class="mt-5 flex items-center gap-3"><div class="w-10 h-10 rounded-full bg-[#065F46] text-white flex items-center justify-center font-bold">M</div><div><div class="font-semibold text-sm">Muhammad Iqbal</div><div class="text-xs text-gray-500">Saryab</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="py-20 bg-white">
+  <div class="max-w-5xl mx-auto px-4">
+    <div class="text-center mb-12 reveal"><h2 class="font-heading text-3xl md:text-4xl font-bold text-[#065F46]">Contact / Visit Us</h2></div>
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="reveal bg-[#F3F4F6] rounded-2xl p-8 space-y-5">
+        <div class="flex items-start gap-4"><span class="text-2xl">📍</span><div><div class="font-semibold text-[#065F46]">Address</div><div class="text-gray-600 text-sm">Gas Line Road, Saryab</div></div></div>
+        <div class="flex items-start gap-4"><span class="text-2xl">📞</span><div><div class="font-semibold text-[#065F46]">Phone / WhatsApp</div><a href="tel:03158366684" class="text-gray-600 text-sm hover:text-[#065F46]">03158366684</a></div></div>
+        <div class="flex items-start gap-4"><span class="text-2xl">✉️</span><div><div class="font-semibold text-[#065F46]">Email</div><a href="mailto:naveedshaeed@gmail.com" class="text-gray-600 text-sm hover:text-[#065F46]">naveedshaeed@gmail.com</a></div></div>
+        <div class="flex items-start gap-4"><span class="text-2xl">🕐</span><div><div class="font-semibold text-[#065F46]">Timing</div><div class="text-gray-600 text-sm">Open 24 Hours, 7 Days a Week</div></div></div>
+        <a href="https://maps.google.com/?q=Gas+Line+Road+Saryab" class="inline-block mt-2 bg-[#065F46] text-white px-6 py-3 rounded-full font-semibold text-sm hover:bg-[#044a37] transition">Get Directions</a>
+      </div>
+      <div class="reveal rounded-2xl overflow-hidden shadow-lg">
+        <iframe src="https://www.google.com/maps?q=Gas+Line+Road+Saryab&output=embed" class="w-full h-full min-h-[320px] border-0" loading="lazy"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-[#065F46] text-white">
+  <div class="max-w-7xl mx-auto px-4 py-12 grid md:grid-cols-3 gap-8">
+    <div>
+      <div class="flex items-center gap-2"><div class="w-11 h-11 rounded-xl bg-white text-[#065F46] flex items-center justify-center font-bold text-xl">AM</div><div><div class="font-heading font-bold">Al Madina</div><div class="text-xs opacity-80">Pharmacy</div></div></div>
+      <p class="text-sm opacity-80 mt-4 leading-relaxed">Sehat Ka Bharosa - Saryab Ki Apni Pharmacy. Open 24 Hours, 7 Days.</p>
+    </div>
+    <div>
+      <h4 class="font-heading font-semibold mb-3">Quick Links</h4>
+      <ul class="space-y-2 text-sm opacity-90">
+        <li><a href="#home" class="hover:opacity-100">Home</a></li>
+        <li><a href="#services" class="hover:opacity-100">Services</a></li>
+        <li><a href="#why" class="hover:opacity-100">Why Us</a></li>
+        <li><a href="#reviews" class="hover:opacity-100">Reviews</a></li>
+        <li><a href="#contact" class="hover:opacity-100">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-heading font-semibold mb-3">Contact</h4>
+      <ul class="space-y-2 text-sm opacity-90">
+        <li>Gas Line Road, Saryab</li>
+        <li>03158366684</li>
+        <li>naveedshaeed@gmail.com</li>
+        <li>Open 24 Hours</li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-white/20 text-center text-xs opacity-70 py-4">Copyright © 2026 Al Madina Pharmacy. All rights reserved.</div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/923158366684" class="wa-float fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-2xl hover:scale-110 transition" aria-label="WhatsApp">
+  <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
